@@ -6,6 +6,7 @@ Language code: jpn
 Lines: __manual__
 Author: Le Tuan Anh
 Date: May 27 2018
+# this is a comment. All comment lines will be ignored.
 
 #----------------------------
 ident: 01a_01
@@ -14,7 +15,8 @@ tokens: {猫/ねこ} が {好/す}き です 。
 translit: neko ga suki desu .
 gloss: cat SUBM likeable COP .
 translat: I like cats.
-
+gender: n
+# gender: m/f/n
 
 # other sentence
 ident: 01a_02
